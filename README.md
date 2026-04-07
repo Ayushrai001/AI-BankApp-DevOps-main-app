@@ -321,6 +321,6 @@ All scan reports (OWASP, Trivy, ZAP) are uploaded as downloadable **Artifacts** 
 
 Happy Learning
 
-**TrainWithShubham**  
+**AyushKumarRai**  
 
 </div>
